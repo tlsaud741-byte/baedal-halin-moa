@@ -122,12 +122,15 @@ export function formatDiscountBadge(promo: Promotion): string {
 }
 
 /**
- * 기준 날짜에 공개 중이며 아직 끝나지 않은 행사인지 검사합니다.
+ * 기준 날짜(와 그 요일)에 공개 중이며 아직 끝나지 않은 행사인지 검사합니다.
  */
 export function isPromotionActiveOnDate(promo: Promotion, dateStr: string): boolean {
   if (promo.status !== 'published') return false;
   if (promo.startDate && promo.startDate > dateStr) return false;
   if (promo.endDate !== null && promo.endDate !== undefined && promo.endDate < dateStr) {
+    return false;
+  }
+  if (promo.daysOfWeek?.length && !promo.daysOfWeek.includes(getDayOfWeekFromDateString(dateStr))) {
     return false;
   }
   return true;
@@ -152,9 +155,9 @@ function getCarrierDisplayShort(carrier: Carrier): string {
   return carrier;
 }
 
-function buildDayMismatchText(days: number[]): string {
+export function formatDaysOfWeek(days: number[]): string {
   const names = ['일', '월', '화', '수', '목', '금', '토'];
-  return `${days.map((d) => names[d] ?? '').filter(Boolean).join('·')}요일만 적용`;
+  return `${days.map((d) => names[d] ?? '').filter(Boolean).join('·')}요일`;
 }
 
 export function checkPromotionEligibility(
@@ -174,16 +177,6 @@ export function checkPromotionEligibility(
       return {
         eligible: false,
         reason: `${getCarrierDisplayShort(promo.carrier)} 멤버십 선택 시 적용돼요`,
-      };
-    }
-  }
-
-  if (promo.daysOfWeek && promo.daysOfWeek.length > 0) {
-    const todayDow = getDayOfWeekFromDateString(options.dateStr);
-    if (!promo.daysOfWeek.includes(todayDow)) {
-      return {
-        eligible: false,
-        reason: buildDayMismatchText(promo.daysOfWeek),
       };
     }
   }
@@ -263,7 +256,7 @@ export function evaluateBrandDeals(brand: Brand, options: DealEvaluationOptions)
     };
 
     if (eligibility.eligible) {
-      if (promo.isUpTo) {
+      if (promo.isUpTo || promo.hasCondition) {
         conditionalPromotions.push(item);
       } else {
         confirmedPromotions.push(item);

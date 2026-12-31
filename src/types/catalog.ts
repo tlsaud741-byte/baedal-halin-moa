@@ -21,6 +21,7 @@ export interface Promotion {
   discountValue: number;
   maxDiscountAmount?: number;
   isUpTo?: boolean;
+  hasCondition?: boolean; // 첫 주문·회원가입·선착순처럼 조건이 붙어 순위에서 빼는 할인
   carrier: Carrier | null;
   daysOfWeek?: number[]; // 0=일, 1=월, ..., 6=토
   minOrderAmount?: number;

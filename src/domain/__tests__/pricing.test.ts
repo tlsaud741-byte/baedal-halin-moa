@@ -1,5 +1,6 @@
 import { describe, expect, it, vi, afterEach } from 'vitest';
-import bundledCatalogRaw from '../../data/bundledCatalog.json';
+// 앱 할인 정보는 매일 자동으로 바뀌므로, 계산 규칙은 고정해 둔 2027-01-01 자료로 검사합니다.
+import bundledCatalogRaw from './fixtures/catalog-2027-01-01.json';
 import { isValidCatalog, loadCatalog } from '../../data/catalogLoader';
 import type { Brand, Carrier, Catalog, OrderMethod } from '../../types/catalog';
 import {

@@ -363,7 +363,7 @@ function renderBrands() {
                   <div>
                     <span class="promo-badge ${st}">${label}</span>
                     ${stale ? `<span class="promo-badge ending">확인한 지 오래됐어요</span>` : ''}
-                    ${p.isUpTo ? `<span class="promo-badge cond">조건부(순위 제외)</span>` : ''}
+                    ${p.isUpTo || p.hasCondition ? `<span class="promo-badge cond">조건부(순위 제외)</span>` : ''}
                     <strong>${escapeHtml(disc)}</strong> · ${escapeHtml(p.channel)}
                   </div>
                   <div style="font-size:13px;font-weight:700;">${escapeHtml(p.title)}</div>

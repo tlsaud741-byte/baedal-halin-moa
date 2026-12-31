@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { BannerAdSlot } from '../components/BannerAdSlot';
 import {
   evaluateBrandDeals,
+  formatDaysOfWeek,
   formatDiscountBadge,
   formatDiscountRate,
   formatPromotionPeriod,
@@ -103,6 +104,12 @@ export function BrandDetailPage({
               .filter(Boolean)
               .join(' · ') || '별도 조건 안내 없음'}
           </span>
+          {p.daysOfWeek && p.daysOfWeek.length > 0 && (
+            <>
+              <span className="promo-meta-key">되는 요일</span>
+              <span className="promo-meta-val">{formatDaysOfWeek(p.daysOfWeek)}</span>
+            </>
+          )}
           <span className="promo-meta-key">행사 기간</span>
           <span className="promo-meta-val">{formatPromotionPeriod(p)}</span>
           <span className="promo-meta-key">출처</span>
@@ -225,7 +232,7 @@ export function BrandDetailPage({
             조건이 맞으면 더 받을 수 있어요 ({evaluated.conditionalPromotions.length}건)
           </h2>
           <p className="section-subnote">
-            '최대' 할인이나 VIP 전용 혜택은 사람마다 달라서 1위 순위에는 넣지 않았어요.
+            '최대' 할인이나 VIP 전용, 첫 주문·선착순처럼 조건이 붙은 혜택은 사람마다 달라서 1위 순위에는 넣지 않았어요.
           </p>
           {evaluated.conditionalPromotions.map((item) => renderPromoCard(item, 'conditional'))}
         </section>
