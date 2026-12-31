@@ -4,7 +4,7 @@
   "appName": "baedal-halin-moa",
   "subtitle": "오늘 치킨·피자·떡볶이 할인 큰 곳 비교",
   "primaryColor": "#3182F6",
-  "remoteDataUrl": "",
+  "remoteDataUrl": "https://tlsaud741-byte.github.io/baedal-halin-moa/catalog.json",
   "ads": {
     "enabled": false,
     "interstitialCooldownMinutes": 30,
