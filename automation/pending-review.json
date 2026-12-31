@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastRunAt": "2026-12-31T21:30:59.557Z",
+  "lastRunAt": "2026-12-31T21:56:04.652Z",
   "lastRunDateKst": "2027-01-01",
   "lastExpiredCount": 0,
   "expiredHistory": [],
@@ -263,7 +263,7 @@
       "checkedAt": "2027-01-01",
       "status": "auto_checked",
       "extractedCount": 4,
-      "newCandidateCount": 3,
+      "newCandidateCount": 0,
       "reason": "정상 확인 (행사 후보 4건 읽음)"
     },
     {
@@ -277,7 +277,7 @@
       "checkedAt": "2027-01-01",
       "status": "auto_checked",
       "extractedCount": 2,
-      "newCandidateCount": 2,
+      "newCandidateCount": 0,
       "reason": "정상 확인 (행사 후보 2건 읽음)"
     },
     {
@@ -391,7 +391,7 @@
       "checkedAt": "2027-01-01",
       "status": "auto_checked",
       "extractedCount": 14,
-      "newCandidateCount": 8,
+      "newCandidateCount": 0,
       "reason": "정상 확인 (행사 후보 14건 읽음)"
     },
     {
