@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "lastCheckedAt": "2027-01-01T07:33:24+09:00",
+  "promotions": {
+    "mexicana-muse-dca49fe64c": {
+      "brandId": "mexicana",
+      "promo": {
+        "id": "mexicana-muse-dca49fe64c",
+        "title": "웰컴 할인쿠폰 5,000원",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 5000,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "멕시카나 앱 회원가입 시 최초 1회 자동발급, 가입 후 한 달 이내 사용, 앱에서만(포장/배달)",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "멕시카나 공식 안내",
+        "sourceUrl": "https://mexicana.spge.kr/event/detail/305",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "pelicana-muse-1b07014649": {
+      "brandId": "pelicana",
+      "promo": {
+        "id": "pelicana-muse-1b07014649",
+        "title": "쿠팡이츠 전 메뉴 6,000원 할인",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery"
+        ],
+        "discountType": "fixed",
+        "discountValue": 6000,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "쿠팡이츠 배달 주문, 선착순 소진 후 3,000원, 참여 매장만, 포장·함께주문 제외",
+        "startDate": "2026-12-28",
+        "endDate": "2027-01-03",
+        "sourceName": "페리카나 공식 안내",
+        "sourceUrl": "https://www.pelicana.co.kr/community/event_detail?id=225",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "pelicana-muse-ea231c3c97": {
+      "brandId": "pelicana",
+      "promo": {
+        "id": "pelicana-muse-ea231c3c97",
+        "title": "쿠팡이츠 펩시세트 3종 8,000원 할인",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery"
+        ],
+        "discountType": "fixed",
+        "discountValue": 8000,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "쿠팡이츠 배달 주문, 펩시세트 3종, 선착순 소진 후 5,000원, 참여 매장만, 포장·함께주문 제외",
+        "startDate": "2026-12-28",
+        "endDate": "2027-01-03",
+        "sourceName": "페리카나 공식 안내",
+        "sourceUrl": "https://www.pelicana.co.kr/community/event_detail?id=225",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "pizzahut-muse-f11b616a4f": {
+      "brandId": "pizzahut",
+      "promo": {
+        "id": "pizzahut-muse-f11b616a4f",
+        "title": "반값다 피자헛 평일 포장 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "pickup"
+        ],
+        "discountType": "percent",
+        "discountValue": 50,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "memberCondition": "온라인 회원 로그인, 평일, 대상 피자, 공휴일 제외",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "sourceName": "피자헛 공식 안내",
+        "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/hellopizzahut",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "pizzahut-muse-176ed8cd24": {
+      "brandId": "pizzahut",
+      "promo": {
+        "id": "pizzahut-muse-176ed8cd24",
+        "title": "반값다 피자헛 평일 배달 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery"
+        ],
+        "discountType": "percent",
+        "discountValue": 40,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "daysOfWeek": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "memberCondition": "온라인 회원 로그인, 평일, 대상 피자, 공휴일 제외",
+        "startDate": "2027-01-01",
+        "endDate": "2027-12-31",
+        "sourceName": "피자헛 공식 안내",
+        "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/hellopizzahut",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "pizzahut-muse-9f0417486a": {
+      "brandId": "pizzahut",
+      "promo": {
+        "id": "pizzahut-muse-9f0417486a",
+        "title": "OK캐쉬백 할인",
+        "channel": "OK캐쉬백",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "percent",
+        "discountValue": 30,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "OK캐쉬백 포인트 15%차감",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "피자헛 공식 안내",
+        "sourceUrl": "https://auth.pizzahut.co.kr/misc/partner-discount",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "alvolo-muse-c7176f01be": {
+      "brandId": "alvolo",
+      "promo": {
+        "id": "alvolo-muse-c7176f01be",
+        "title": "신규회원 가입 혜택",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 8500,
+        "isUpTo": true,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "신규회원 가입",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "피자알볼로 공식 안내",
+        "sourceUrl": "https://ii.pizzaalvolo.co.kr/",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "banolim-muse-a2d42eeadd": {
+      "brandId": "banolim",
+      "promo": {
+        "id": "banolim-muse-a2d42eeadd",
+        "title": "매주 수요일은 반올림데이 배달 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery"
+        ],
+        "discountType": "fixed",
+        "discountValue": 4000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "daysOfWeek": [
+          3
+        ],
+        "memberCondition": "매주 수요일, 배달 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상",
+        "startDate": "2024-07-01",
+        "endDate": "2027-08-03",
+        "sourceName": "반올림피자 공식 안내",
+        "sourceUrl": "https://www.banolimpizza.com/event/detail/72199715-0c23-4adf-b47f-81564065775d",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "banolim-muse-b68f95b0ba": {
+      "brandId": "banolim",
+      "promo": {
+        "id": "banolim-muse-b68f95b0ba",
+        "title": "매주 수요일은 반올림데이 포장 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 6000,
+        "isUpTo": true,
+        "hasCondition": false,
+        "carrier": null,
+        "daysOfWeek": [
+          3
+        ],
+        "memberCondition": "매주 수요일, 포장 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상",
+        "startDate": "2024-07-01",
+        "endDate": "2027-08-03",
+        "sourceName": "반올림피자 공식 안내",
+        "sourceUrl": "https://www.banolimpizza.com/event/detail/72199715-0c23-4adf-b47f-81564065775d",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "banolim-muse-6dfcad8784": {
+      "brandId": "banolim",
+      "promo": {
+        "id": "banolim-muse-6dfcad8784",
+        "title": "포장 주문 시 4천원 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 4000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "반올림 APP 전용, 상시 진행, 피자 레귤러 사이즈 이상",
+        "startDate": "2024-07-01",
+        "endDate": "2027-08-03",
+        "sourceName": "반올림피자 공식 안내",
+        "sourceUrl": "https://www.banolimpizza.com/event/detail/9f0a8fdf-a27c-4364-b585-f953935ff440",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "banolim-muse-a7e69ab565": {
+      "brandId": "banolim",
+      "promo": {
+        "id": "banolim-muse-a7e69ab565",
+        "title": "회원가입 웰컴 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 3000,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "회원가입 시 쿠폰 자동 발급",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "반올림피자 공식 안내",
+        "sourceUrl": "https://www.banolimpizza.com/",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "youngman-muse-325c973046": {
+      "brandId": "youngman",
+      "promo": {
+        "id": "youngman-muse-325c973046",
+        "title": "1월 배달의민족 할인 안내",
+        "channel": "배달의민족",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 7500,
+        "isUpTo": true,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "배달의민족 주문",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-17",
+        "sourceName": "청년피자 공식 안내",
+        "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=190",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "youngman-muse-14e087e029": {
+      "brandId": "youngman",
+      "promo": {
+        "id": "youngman-muse-14e087e029",
+        "title": "1월 요기요 할인 안내",
+        "channel": "요기요",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 8500,
+        "isUpTo": true,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "요기요 주문",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-10",
+        "sourceName": "청년피자 공식 안내",
+        "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=191",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "youngman-muse-52013ceae6": {
+      "brandId": "youngman",
+      "promo": {
+        "id": "youngman-muse-52013ceae6",
+        "title": "1월 쿠팡이츠 할인 안내",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 9000,
+        "isUpTo": true,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "쿠팡이츠 주문",
+        "startDate": "2027-01-04",
+        "endDate": "2027-01-10",
+        "sourceName": "청년피자 공식 안내",
+        "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=192",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "youngman-muse-796974d229": {
+      "brandId": "youngman",
+      "promo": {
+        "id": "youngman-muse-796974d229",
+        "title": "1월 땡겨요 할인 안내",
+        "channel": "땡겨요",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 5000,
+        "isUpTo": true,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "땡겨요 주문",
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-17",
+        "sourceName": "청년피자 공식 안내",
+        "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=193",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "sinjeon-muse-5d15f95c90": {
+      "brandId": "sinjeon",
+      "promo": {
+        "id": "sinjeon-muse-5d15f95c90",
+        "title": "신전떡볶이 앱 출시 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 7000,
+        "isUpTo": true,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "신전떡볶이 앱 첫 주문 시 최대 7천원 혜택",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "신전떡볶이 공식 안내",
+        "sourceUrl": "https://www.sinjeon.co.kr",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    }
+  }
+}
