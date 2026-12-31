@@ -32,14 +32,14 @@ function isHttpsUrl(value) {
   }
 }
 
-/** 뮤즈가 쓰는 브랜드 이름을 앱 이름으로 맞춥니다. */
-export function normalizeMuseBrands(data) {
+/** 뮤즈가 쓰는 브랜드 이름을 앱 이름으로 맞추고, 요청으로 앱에서 뺀 브랜드는 걸러 냅니다. */
+export function normalizeMuseBrands(data, removedBrands = []) {
   if (!Array.isArray(data?.brands)) return data;
   return {
     ...data,
-    brands: data.brands.map((b) =>
-      Object.hasOwn(BRAND_ALIASES, b?.brandId) ? { ...b, brandId: BRAND_ALIASES[b.brandId] } : b,
-    ),
+    brands: data.brands
+      .map((b) => (Object.hasOwn(BRAND_ALIASES, b?.brandId) ? { ...b, brandId: BRAND_ALIASES[b.brandId] } : b))
+      .filter((b) => !removedBrands.includes(b?.brandId)),
   };
 }
 

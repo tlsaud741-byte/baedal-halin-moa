@@ -353,7 +353,7 @@ export function rankBrands(brands: Brand[], options: DealEvaluationOptions): Eva
 }
 
 /**
- * 브랜드가 10개(minBrandsToOpen) 이상 채워진 음식 종류만 화면에 엽니다.
+ * 브랜드가 기준 수(minBrandsToOpen) 이상 채워진 음식 종류만 화면에 엽니다.
  */
 export function getOpenCategories(catalog: Catalog): Category[] {
   return catalog.categories.filter((cat) => cat.brands.length >= cat.minBrandsToOpen);

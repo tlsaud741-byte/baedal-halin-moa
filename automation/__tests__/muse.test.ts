@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { partitionRankedBrands } from '../../src/domain/pricing';
+import { getOpenCategories, partitionRankedBrands } from '../../src/domain/pricing';
 import type { Catalog, Promotion } from '../../src/types/catalog';
 import { isVipOnly, mergeMuseIntoCatalog, normalizeMuseBrands, validateMuseFile } from '../lib/muse.mjs';
 import { expireEndedPromotions } from '../lib/diff.mjs';
@@ -206,11 +206,27 @@ describe('뮤즈 할인 반영', () => {
     expect(rank('tteokbokki', null)[0]).toMatchObject({ discountAmount: 3000, brand: { id: 'yupdduk' } });
   });
 
-  it('지금 앱이 쓰는 할인 정보도 브랜드 30곳, 겹치지 않는 id, 똑같은 파일 3개를 지킨다', () => {
+  it('브랜드 요청으로 앱에서 빼도 나머지는 계속 반영되고, 5곳까지는 메뉴가 열려 있다', () => {
+    const catalog = base();
+    const chicken = catalog.categories.find((c) => c.id === 'chicken')!;
+    chicken.minBrandsToOpen = 5;
+    chicken.brands = chicken.brands.filter((b) => b.id !== 'mexicana');
+    expect(validateMuseFile(normalizeMuseBrands(sample()), catalog, NOW)).not.toEqual([]);
+    const muse = normalizeMuseBrands(sample(), ['mexicana']);
+    expect(validateMuseFile(muse, catalog, NOW)).toEqual([]);
+    expect(merge(catalog, null, muse).report.added).toHaveLength(15);
+    chicken.brands = chicken.brands.slice(0, 5);
+    expect(getOpenCategories(catalog).map((c) => c.id)).toContain('chicken');
+    chicken.brands = chicken.brands.slice(0, 4);
+    expect(getOpenCategories(catalog).map((c) => c.id)).not.toContain('chicken');
+  });
+
+  it('지금 앱이 쓰는 할인 정보도 열리는 기준 5곳, 겹치지 않는 id, 똑같은 파일 3개를 지킨다', () => {
     const texts = ['docs/catalog.json', 'public/catalog.json', 'src/data/bundledCatalog.json'].map((p) => readFileSync(join(ROOT, p), 'utf8'));
     expect(new Set(texts).size).toBe(1);
     const live: Catalog = JSON.parse(texts[0]);
-    expect(live.categories.map((c) => c.brands.length)).toEqual([10, 10, 10]);
+    expect(live.categories.map((c) => c.minBrandsToOpen)).toEqual([5, 5, 5]);
+    expect(getOpenCategories(live)).toHaveLength(3);
     const ids = live.categories.flatMap((c) => c.brands.flatMap((b) => b.promotions.map((p) => p.id)));
     expect(new Set(ids).size).toBe(ids.length);
   });

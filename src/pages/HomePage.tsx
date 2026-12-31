@@ -168,6 +168,10 @@ export function HomePage({
         <strong>비교 기준 안내</strong>
         <div>{basisNotice}</div>
         <div>{storeNotice}</div>
+        <p className="brand-contact-note" data-testid="brand-contact-note">
+          할인 정보가 실리는 걸 원하지 않는 브랜드는 연락 주세요. 바로 빼드릴게요. 문의:{' '}
+          <span className="brand-contact-mail">team.roadpixel@gmail.com</span>
+        </p>
       </div>
 
       <BannerAdSlot placement="home_bottom" />

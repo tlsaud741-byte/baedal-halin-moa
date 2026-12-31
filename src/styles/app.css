@@ -714,6 +714,17 @@ button:focus-visible {
   color: var(--text-secondary);
 }
 
+.brand-contact-note {
+  margin: 8px 0 0;
+  font-size: 11px;
+}
+
+.brand-contact-mail {
+  white-space: nowrap;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
 .inline-banner-notice {
   background: #fffbeb;
   border: 1px solid #fde68a;

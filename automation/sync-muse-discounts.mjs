@@ -30,10 +30,11 @@ async function downloadMuseFile() {
 }
 
 async function run() {
+  const { items: exclusions, removedBrands } = readJson(join(HERE, 'muse-exclusions.json'));
   const text = await downloadMuseFile();
   let muse;
   try {
-    muse = normalizeMuseBrands(JSON.parse(text));
+    muse = normalizeMuseBrands(JSON.parse(text), removedBrands);
   } catch {
     throw new Error('뮤즈 파일이 깨져 있어요. 어제 정보를 그대로 둬요.');
   }
@@ -49,7 +50,7 @@ async function run() {
     catalog,
     state: existsSync(STATE_PATH) ? readJson(STATE_PATH) : null,
     muse,
-    exclusions: readJson(join(HERE, 'muse-exclusions.json')).items,
+    exclusions,
     todayKst,
   });
 

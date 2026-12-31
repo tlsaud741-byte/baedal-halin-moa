@@ -8,7 +8,7 @@
       "id": "chicken",
       "label": "치킨",
       "standardMenuLabel": "대표 후라이드 한 마리",
-      "minBrandsToOpen": 10,
+      "minBrandsToOpen": 5,
       "brands": [
         {
           "id": "bbq",
@@ -348,7 +348,7 @@
       "id": "pizza",
       "label": "피자",
       "standardMenuLabel": "대표 라지(L) 피자 한 판",
-      "minBrandsToOpen": 10,
+      "minBrandsToOpen": 5,
       "brands": [
         {
           "id": "dominos",
@@ -1404,7 +1404,7 @@
       "id": "tteokbokki",
       "label": "떡볶이",
       "standardMenuLabel": "대표 기본 떡볶이 (인분 표기)",
-      "minBrandsToOpen": 10,
+      "minBrandsToOpen": 5,
       "brands": [
         {
           "id": "sinjeon",
