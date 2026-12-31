@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2027-01-01T07:33:24+09:00",
+  "lastCheckedAt": "2027-01-01T07:38:55+09:00",
   "promotions": {
     "mexicana-muse-dca49fe64c": {
       "brandId": "mexicana",
@@ -402,6 +402,55 @@
         "endDate": null,
         "sourceName": "신전떡볶이 공식 안내",
         "sourceUrl": "https://www.sinjeon.co.kr",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "dominos-muse-cc12e7a7fa": {
+      "brandId": "dominos",
+      "promo": {
+        "id": "dominos-muse-cc12e7a7fa",
+        "title": "KT 멤버십 VVIP 초이스혜택",
+        "channel": "KT 멤버십",
+        "orderMethods": [
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 20000,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": "KT",
+        "minOrderAmount": 30000,
+        "memberCondition": "VVIP 등급, 방문포장 시, VVIP 초이스 통합 월 1회, 피자 필수 주문",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "도미노피자 공식 안내",
+        "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
+        "verifiedAt": "2027-01-01",
+        "status": "published"
+      }
+    },
+    "dominos-muse-234405f0af": {
+      "brandId": "dominos",
+      "promo": {
+        "id": "dominos-muse-234405f0af",
+        "title": "KT 멤버십 생일혜택",
+        "channel": "KT 멤버십",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "percent",
+        "discountValue": 25,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": "KT",
+        "memberCondition": "전등급, 생일인 달 한정, 생일파티세트만",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "도미노피자 공식 안내",
+        "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
         "verifiedAt": "2027-01-01",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
