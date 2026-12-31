@@ -1,0 +1,902 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2027-01-01T07:38:55+09:00",
+  "brands": [
+    {
+      "brandId": "bbq",
+      "categoryId": "chicken",
+      "status": "no_discount",
+      "statusReason": "공식 이벤트 목록(진행중 OPEN) 0건, 메인 이벤트 배너 없음. 12월 이벤트(쏘이뿜·필릭스 굿즈 등)는 2026-12-31 종료로 지난 이벤트에만 있음",
+      "promotions": []
+    },
+    {
+      "brandId": "norang",
+      "categoryId": "chicken",
+      "status": "blocked",
+      "statusReason": "공식 메인 배너는 신메뉴(고추장 레드 크런치·대파 간장·치즈볼) 링크였으나 배너 이미지 직접 다운로드 시 연결이 종료됐고, 공식 이벤트 목록 페이지 본문·이미지가 추출되지 않아 할인 금액을 확인할 수 없음",
+      "promotions": []
+    },
+    {
+      "brandId": "mexicana",
+      "categoryId": "chicken",
+      "status": "ok",
+      "statusReason": "전메뉴 포장 5,000원 배너는 상세 그림에 쿠폰 사용기한 2026-11-30까지로 적혀 있어 기간 지난 것으로 보고 제외함. 치필링 반마리 무료증정은 금액 숫자 없어 제외",
+      "promotions": [
+        {
+          "title": "웰컴 할인쿠폰 5,000원",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 5000,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "멕시카나 앱 회원가입 시 최초 1회 자동발급, 가입 후 한 달 이내 사용, 앱에서만(포장/배달)",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://mexicana.spge.kr/event/detail/305",
+          "evidence": "[그림] 웰컴할인쿠폰 5,000원, 앱에서만 사용(포장/배달)",
+          "daysOfWeek": null,
+          "hasCondition": true
+        },
+        {
+          "title": "SKT T멤버십 3,000원 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 3000,
+          "isUpTo": false,
+          "carrier": "SKT",
+          "minOrderAmount": null,
+          "memberCondition": "SKT 고객, 치킨 메뉴 포함 17,000원 이상 구매 시, 월 1인당 2회, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://www.mexicana.co.kr/main/index.asp",
+          "evidence": "[그림] SKT 고객이라면 누구나 3천원 할인 3,000원",
+          "daysOfWeek": null,
+          "hasCondition": false
+        }
+      ]
+    },
+    {
+      "brandId": "pelicana",
+      "categoryId": "chicken",
+      "status": "ok",
+      "statusReason": "배달의민족 최대 5,000원(2026-12-14~12-20)은 기간 지나 제외. 창업 지원금 배너는 제외",
+      "promotions": [
+        {
+          "title": "쿠팡이츠 전 메뉴 6,000원 할인",
+          "orderMethods": [
+            "delivery"
+          ],
+          "discountType": "fixed",
+          "discountValue": 6000,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "쿠팡이츠 배달 주문, 선착순 소진 후 3,000원, 참여 매장만, 포장·함께주문 제외",
+          "startDate": "2026-12-28",
+          "endDate": "2027-01-03",
+          "sourceUrl": "https://www.pelicana.co.kr/community/event_detail?id=225",
+          "evidence": "[그림] 전 메뉴 할인 6,000원 *선착순 소진 후 3,000원",
+          "daysOfWeek": null,
+          "hasCondition": true
+        },
+        {
+          "title": "쿠팡이츠 펩시세트 3종 8,000원 할인",
+          "orderMethods": [
+            "delivery"
+          ],
+          "discountType": "fixed",
+          "discountValue": 8000,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "쿠팡이츠 배달 주문, 펩시세트 3종, 선착순 소진 후 5,000원, 참여 매장만, 포장·함께주문 제외",
+          "startDate": "2026-12-28",
+          "endDate": "2027-01-03",
+          "sourceUrl": "https://www.pelicana.co.kr/community/event_detail?id=225",
+          "evidence": "[그림] 펩시세트 3종 할인 8,000원 *선착순 소진 후 5,000원",
+          "daysOfWeek": null,
+          "hasCondition": true
+        }
+      ]
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "bhc",
+      "status": "ok",
+      "statusReason": "공식 이벤트 목록과 배너 그림 글자가 텍스트로 열리지 않아 공식 홈페이지 금액은 확인 못함; KT·LGU+ 제휴에서 bhc 못 찾음",
+      "promotions": [
+        {
+          "title": "bhc x SKT T멤버십",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 4000,
+          "isUpTo": false,
+          "carrier": "SKT",
+          "minOrderAmount": 20000,
+          "memberCondition": "T멤버십 전등급, 월 2회, bhc 앱 주문",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://sktmembership.tworld.co.kr/mps/pc-bff/benefitbrand/detail.do?brandId=5814",
+          "evidence": "VGS 4,000원 할인(월 2회), 배달비 제외 20,000원 이상"
+        }
+      ]
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "cheogajip",
+      "status": "blocked",
+      "statusReason": "공식 홈페이지가 사람 확인 화면으로 막혀 배너·이벤트 확인 못함; SKT·KT·LGU+ 제휴에서 처갓집 못 찾음",
+      "promotions": []
+    },
+    {
+      "brandId": "pizzahut",
+      "categoryId": "pizza",
+      "status": "ok",
+      "statusReason": "첫 화면 배달/포장 할인, 회원혜택·반값다 상세, 제휴할인 확인. 주말 1+1은 금액 할인 아님 제외",
+      "promotions": [
+        {
+          "title": "온라인 회원 배달 주문 할인",
+          "orderMethods": [
+            "delivery"
+          ],
+          "discountType": "fixed",
+          "discountValue": 8000,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "온라인 회원, 피자 전 메뉴, 사이즈·매장별 상이",
+          "startDate": "2027-01-01",
+          "endDate": "2027-12-31",
+          "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/memberBenefit",
+          "evidence": "8,000원 할인배달주문 / 최대 1만원, 배달/포장·사이즈별 상이",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "온라인 회원 포장 주문 할인",
+          "orderMethods": [
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 10000,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "온라인 회원, 피자 전 메뉴, 사이즈·매장별 상이",
+          "startDate": "2027-01-01",
+          "endDate": "2027-12-31",
+          "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/memberBenefit",
+          "evidence": "10,000원 할인포장주문 / 최대 1만원 할인",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "반값다 피자헛 평일 포장 할인",
+          "orderMethods": [
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 50,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "온라인 회원 로그인, 평일, 대상 피자, 공휴일 제외",
+          "startDate": "2027-01-01",
+          "endDate": "2027-12-31",
+          "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/hellopizzahut",
+          "evidence": "매주 평일 포장 50% 할인 / 배달 40% 할인",
+          "daysOfWeek": [
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "hasCondition": true
+        },
+        {
+          "title": "반값다 피자헛 평일 배달 할인",
+          "orderMethods": [
+            "delivery"
+          ],
+          "discountType": "percent",
+          "discountValue": 40,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "온라인 회원 로그인, 평일, 대상 피자, 공휴일 제외",
+          "startDate": "2027-01-01",
+          "endDate": "2027-12-31",
+          "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/hellopizzahut",
+          "evidence": "매주 평일 포장 50% 할인 / 배달 40% 할인",
+          "daysOfWeek": [
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "hasCondition": true
+        },
+        {
+          "title": "SKT 멤버십 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 20,
+          "isUpTo": false,
+          "carrier": "SKT",
+          "minOrderAmount": null,
+          "memberCondition": "SKT 멤버십 SILVER/GOLD, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://auth.pizzahut.co.kr/misc/partner-discount",
+          "evidence": "SILVER/GOLD *20%*",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "SKT 멤버십 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 30,
+          "isUpTo": false,
+          "carrier": "SKT",
+          "minOrderAmount": null,
+          "memberCondition": "SKT 멤버십 VIP, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://auth.pizzahut.co.kr/misc/partner-discount",
+          "evidence": "VIP *30%*",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "LG U+멤버십 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 15,
+          "isUpTo": false,
+          "carrier": "LGU",
+          "minOrderAmount": null,
+          "memberCondition": "LG U+멤버십, 주문금액 최대 20만원, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://auth.pizzahut.co.kr/misc/partner-discount",
+          "evidence": "전체금액 *15%할인*",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "KT 멤버십 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 15,
+          "isUpTo": false,
+          "carrier": "KT",
+          "minOrderAmount": null,
+          "memberCondition": "KT 멤버십, 주문금액 최대 20만원, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://auth.pizzahut.co.kr/misc/partner-discount",
+          "evidence": "전체금액 *15%할인*",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "OK캐쉬백 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 30,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "OK캐쉬백 포인트 15%차감, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://auth.pizzahut.co.kr/misc/partner-discount",
+          "evidence": "전체금액 *30%할인*, 포인트 *15%차감*",
+          "daysOfWeek": null,
+          "hasCondition": false
+        }
+      ]
+    },
+    {
+      "brandId": "alvolo",
+      "categoryId": "pizza",
+      "status": "ok",
+      "statusReason": "메인 신규회원 혜택 확인. 이벤트 목록 페이지는 텍스트가 비어 배너 금액 추가 확인 못함",
+      "promotions": [
+        {
+          "title": "신규회원 가입 혜택",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 8500,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "신규회원 가입, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://ii.pizzaalvolo.co.kr/",
+          "evidence": "신규회원 가입 최대 8,500원 혜택",
+          "daysOfWeek": null,
+          "hasCondition": true
+        },
+        {
+          "carrier": "SKT",
+          "discountType": "percent",
+          "discountValue": 15,
+          "endDate": null,
+          "evidence": "배달 주문 시 15% 할인, 포장 주문 시 20% 할인",
+          "isUpTo": false,
+          "memberCondition": "VIP/GOLD/SILVER, 일 1회, 앱 주문",
+          "minOrderAmount": 20000,
+          "orderMethods": [
+            "delivery"
+          ],
+          "sourceUrl": "https://sktmembership.tworld.co.kr/mps/pc-bff/benefitbrand/detail.do?brandId=5818",
+          "startDate": null,
+          "title": "SKT T멤버십 피자알볼로 배달 15% 할인",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "carrier": "SKT",
+          "discountType": "percent",
+          "discountValue": 20,
+          "endDate": null,
+          "evidence": "배달 주문 시 15% 할인, 포장 주문 시 20% 할인",
+          "isUpTo": false,
+          "memberCondition": "VIP/GOLD/SILVER, 일 1회, 앱 주문",
+          "minOrderAmount": 20000,
+          "orderMethods": [
+            "pickup"
+          ],
+          "sourceUrl": "https://sktmembership.tworld.co.kr/mps/pc-bff/benefitbrand/detail.do?brandId=5818",
+          "startDate": null,
+          "title": "SKT T멤버십 피자알볼로 포장 20% 할인",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "carrier": "KT",
+          "discountType": "percent",
+          "discountValue": 15,
+          "endDate": null,
+          "evidence": "전등급 : 15% 할인(온라인 주문 시), 일 1회",
+          "isUpTo": false,
+          "memberCondition": "전등급, 일 1회, 온라인 선결제, 최대 20만원 한도, 배달/포장 안 적혀 있음",
+          "minOrderAmount": null,
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "sourceUrl": "https://m.membership.kt.com/discount/partner/C21/95/s_PartnerDetail.do",
+          "startDate": null,
+          "title": "KT 멤버십 피자알볼로 15% 할인",
+          "daysOfWeek": null,
+          "hasCondition": false
+        }
+      ]
+    },
+    {
+      "brandId": "banolim",
+      "categoryId": "pizza",
+      "status": "ok",
+      "statusReason": "메인 배너 5장 그림 확인, 진행중 이벤트 4건 상세 확인. 삼성카드 포인트는 금액 없어 제외",
+      "promotions": [
+        {
+          "title": "매주 수요일은 반올림데이 배달 할인",
+          "orderMethods": [
+            "delivery"
+          ],
+          "discountType": "fixed",
+          "discountValue": 4000,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "매주 수요일, 배달 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상",
+          "startDate": "2024-07-01",
+          "endDate": "2027-08-03",
+          "sourceUrl": "https://www.banolimpizza.com/event/detail/72199715-0c23-4adf-b47f-81564065775d",
+          "evidence": "[그림] 최대 6천원 할인, 4천원 배달 전용 6천원 포장 전용",
+          "daysOfWeek": [
+            "wed"
+          ],
+          "hasCondition": false
+        },
+        {
+          "title": "매주 수요일은 반올림데이 포장 할인",
+          "orderMethods": [
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 6000,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "매주 수요일, 포장 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상",
+          "startDate": "2024-07-01",
+          "endDate": "2027-08-03",
+          "sourceUrl": "https://www.banolimpizza.com/event/detail/72199715-0c23-4adf-b47f-81564065775d",
+          "evidence": "[그림] 최대 6천원 할인, 4천원 배달 전용 6천원 포장 전용",
+          "daysOfWeek": [
+            "wed"
+          ],
+          "hasCondition": false
+        },
+        {
+          "title": "포장 주문 시 4천원 할인",
+          "orderMethods": [
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 4000,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "반올림 APP 전용, 상시 진행, 피자 레귤러 사이즈 이상",
+          "startDate": "2024-07-01",
+          "endDate": "2027-08-03",
+          "sourceUrl": "https://www.banolimpizza.com/event/detail/9f0a8fdf-a27c-4364-b585-f953935ff440",
+          "evidence": "[그림] 반올림 APP 전용 포장 주문 시, 4천원 할인",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "통신사 혜택 SKT",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 20,
+          "isUpTo": false,
+          "carrier": "SKT",
+          "minOrderAmount": null,
+          "memberCondition": "T 멤버십 할인 또는 적립, 배달/포장 안 적혀 있음",
+          "startDate": "2025-09-24",
+          "endDate": "2027-08-03",
+          "sourceUrl": "https://www.banolimpizza.com/event/detail/c3d85c8c-675a-4032-9e12-9abd67d7ca52",
+          "evidence": "[그림] T 멤버십 할인 또는 적립 20%",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "통신사 혜택 KT",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 20,
+          "isUpTo": false,
+          "carrier": "KT",
+          "minOrderAmount": null,
+          "memberCondition": "KT 멤버십 할인, 배달/포장 안 적혀 있음",
+          "startDate": "2025-09-24",
+          "endDate": "2027-08-03",
+          "sourceUrl": "https://www.banolimpizza.com/event/detail/c3d85c8c-675a-4032-9e12-9abd67d7ca52",
+          "evidence": "[그림] KT 멤버십 할인 20%",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "통신사 혜택 LG U+",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 20,
+          "isUpTo": false,
+          "carrier": "LGU",
+          "minOrderAmount": null,
+          "memberCondition": "U+ 멤버십 할인, 배달/포장 안 적혀 있음",
+          "startDate": "2025-09-24",
+          "endDate": "2027-08-03",
+          "sourceUrl": "https://www.banolimpizza.com/event/detail/c3d85c8c-675a-4032-9e12-9abd67d7ca52",
+          "evidence": "[그림] U+ 멤버십 할인 20%",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "회원가입 웰컴 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 3000,
+          "isUpTo": false,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "회원가입 시 쿠폰 자동 발급, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://www.banolimpizza.com/",
+          "evidence": "[그림] 회원가입 시, 3천원 할인, 쿠폰 자동 발급",
+          "daysOfWeek": null,
+          "hasCondition": true
+        }
+      ]
+    },
+    {
+      "brandId": "youngman",
+      "categoryId": "pizza",
+      "status": "ok",
+      "statusReason": "1월 프로모션 상세 그림에서 배달앱 4곳 최대할인·기간 확인",
+      "promotions": [
+        {
+          "title": "1월 배달의민족 할인 안내",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 7500,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "배달의민족 주문, 배달/포장 안 적혀 있음",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-17",
+          "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=190",
+          "evidence": "[그림] 배달의민족 최대할인 7,500원 1.01-1.17",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "1월 요기요 할인 안내",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 8500,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "요기요 주문, 배달/포장 안 적혀 있음",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-10",
+          "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=191",
+          "evidence": "[그림] 요기요 최대할인 8,500원 1.01-1.10",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "1월 쿠팡이츠 할인 안내",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 9000,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "쿠팡이츠 주문, 배달/포장 안 적혀 있음",
+          "startDate": "2027-01-04",
+          "endDate": "2027-01-10",
+          "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=192",
+          "evidence": "[그림] 쿠팡이츠 최대할인 9,000원 1.04-1.10",
+          "daysOfWeek": null,
+          "hasCondition": false
+        },
+        {
+          "title": "1월 땡겨요 할인 안내",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 5000,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "땡겨요 주문, 배달/포장 안 적혀 있음",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-17",
+          "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=193",
+          "evidence": "[그림] 땡겨요 최대할인 5,000원 1.01-1.17",
+          "daysOfWeek": null,
+          "hasCondition": false
+        }
+      ]
+    },
+    {
+      "brandId": "59ricepizza",
+      "categoryId": "pizza",
+      "status": "no_discount",
+      "statusReason": "메인 배너 5장 그림 모두 신메뉴·콜라보로 할인 금액 없음, 이벤트 목록 할인 행사는 모두 종료 표기",
+      "promotions": []
+    },
+    {
+      "brandId": "pizzamaru",
+      "categoryId": "pizza",
+      "status": "no_discount",
+      "statusReason": "진행중 이벤트 '등록된 게시물이 없습니다'. 메뉴 '24,900원 할인 판매'는 판매가 표기로 보여 할인액 확정 불가해 제외",
+      "promotions": []
+    },
+    {
+      "brandId": "pizzaschool",
+      "categoryId": "pizza",
+      "status": "no_discount",
+      "statusReason": "메인·이벤트 목록 확인, 최근 이벤트는 매장 오픈 인스타그램·코카콜라 굿즈뿐이라 금액 할인 없음",
+      "promotions": []
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "domino",
+      "status": "ok",
+      "statusReason": "",
+      "promotions": [
+        {
+          "title": "SKT T멤버십 VIP 할인형",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 30,
+          "isUpTo": false,
+          "carrier": "SKT",
+          "minOrderAmount": null,
+          "memberCondition": "VIP 등급, 배달/포장 안 적혀 있음, 1일 1회, 일 최대 60,000원 할인, 세트메뉴 제외",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://sktmembership.tworld.co.kr/mps/pc-bff/benefitbrand/detail.do?brandId=14",
+          "evidence": "할인형 V 30% 할인, 최대 할인 가능 일 최대 VIP 60,000원"
+        },
+        {
+          "title": "SKT T멤버십 GOLD·SILVER 할인형",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 20,
+          "isUpTo": false,
+          "carrier": "SKT",
+          "minOrderAmount": null,
+          "memberCondition": "GOLD·SILVER 등급, 배달/포장 안 적혀 있음, 1일 1회, 일 최대 40,000원 할인, 세트메뉴 제외",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://sktmembership.tworld.co.kr/mps/pc-bff/benefitbrand/detail.do?brandId=14",
+          "evidence": "할인형 GS 20% 할인, 일 최대 Gold/Silver 40,000원 할인"
+        },
+        {
+          "title": "KT 멤버십 VVIP 초이스혜택",
+          "orderMethods": [
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 20000,
+          "isUpTo": false,
+          "carrier": "KT",
+          "minOrderAmount": 30000,
+          "memberCondition": "VVIP 등급, 방문포장 시, VVIP 초이스 통합 월 1회, 피자 필수 주문",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
+          "evidence": "혜택: 2만원 할인 (3만원 이상 결제조건, 방문포장 시)"
+        },
+        {
+          "title": "KT 멤버십 상시혜택 VVIP·VIP",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 20,
+          "isUpTo": false,
+          "carrier": "KT",
+          "minOrderAmount": null,
+          "memberCondition": "VVIP·VIP 등급, 일 1회, 결제 금액 최대 20만원 한도, 전 채널 이용 가능",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
+          "evidence": "대상: VVIP/VIP, 혜택: 20% 할인, 이용횟수: 일 1회"
+        },
+        {
+          "title": "KT 멤버십 상시혜택 GOLD·SILVER·WHITE·일반",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 15,
+          "isUpTo": false,
+          "carrier": "KT",
+          "minOrderAmount": null,
+          "memberCondition": "GOLD·SILVER·WHITE·일반 등급, 일 1회, 결제 금액 최대 20만원 한도, 전 채널 이용 가능",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
+          "evidence": "대상: GOLD/SILVER/WHITE/일반, 혜택: 15% 할인"
+        },
+        {
+          "title": "KT 멤버십 생일혜택",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 25,
+          "isUpTo": false,
+          "carrier": "KT",
+          "minOrderAmount": null,
+          "memberCondition": "전등급, 배달/포장 안 적혀 있음, 생일인 달 한정, 생일파티세트만",
+          "daysOfWeek": null,
+          "hasCondition": true,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
+          "evidence": "혜택: 생일파티세트 25% 할인, 이용월: 생일인 달 한정"
+        },
+        {
+          "title": "LG U+ 멤버십 VVIP·VIP 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 20,
+          "isUpTo": false,
+          "carrier": "LGU",
+          "minOrderAmount": null,
+          "memberCondition": "VVIP·VIP 등급, 배달/포장 안 적혀 있음, 최대 4만원 할인",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://m.lguplus.com/plus/detail/174",
+          "evidence": "U+ 멤버십 VVIP·VIP 고객님은 20% 할인(최대 4만원)"
+        },
+        {
+          "title": "LG U+ 멤버십 우수 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "percent",
+          "discountValue": 15,
+          "isUpTo": false,
+          "carrier": "LGU",
+          "minOrderAmount": null,
+          "memberCondition": "우수 등급, 배달/포장 안 적혀 있음, 최대 3만원 할인",
+          "daysOfWeek": null,
+          "hasCondition": false,
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://m.lguplus.com/plus/detail/174",
+          "evidence": "우수 고객님은 15% 할인(최대 3만원)을 받을 수 있어요"
+        }
+      ]
+    },
+    {
+      "brandId": "sinjeon",
+      "categoryId": "tteokbokki",
+      "status": "ok",
+      "statusReason": "메인 배너 그림에서 앱 출시 최대 7천원 할인 확인. 나머지 메인 배너(크리스마스·가맹·메뉴·795호점)도 그림으로 확인, 할인 없음. 앱 출시 공지 상세 그림 하단 조건은 다운로드가 끊겨 끝까지 읽지 못함",
+      "promotions": [
+        {
+          "title": "신전떡볶이 앱 출시 할인",
+          "orderMethods": [
+            "delivery",
+            "pickup"
+          ],
+          "discountType": "fixed",
+          "discountValue": 7000,
+          "isUpTo": true,
+          "carrier": null,
+          "minOrderAmount": null,
+          "memberCondition": "신전떡볶이 앱 첫 주문 시 최대 7천원 혜택, 배달/포장 안 적혀 있음",
+          "startDate": null,
+          "endDate": null,
+          "sourceUrl": "https://www.sinjeon.co.kr",
+          "evidence": "[그림] 신전떡볶이 앱 출시 최대 7천원 할인",
+          "daysOfWeek": null,
+          "hasCondition": true
+        }
+      ]
+    },
+    {
+      "brandId": "gamtan",
+      "categoryId": "tteokbokki",
+      "status": "no_discount",
+      "statusReason": "공식 메인 배너 4장 그림(닭꼬치·로제 출시·수상)까지 확인했고, 새소식·행사소식 최신이 2020~2021년으로 금액 적힌 할인 없음",
+      "promotions": []
+    },
+    {
+      "brandId": "wehalmae",
+      "categoryId": "tteokbokki",
+      "status": "no_discount",
+      "statusReason": "공식 메인 팝업 그림 3장(신메뉴·가맹모집·TV)과 알레르기 팝업, NEWS 공지·이벤트 목록 확인. 금액 적힌 주문 할인 없음(가맹 원가 30%는 주문 할인 아님)",
+      "promotions": []
+    },
+    {
+      "brandId": "baedduk",
+      "categoryId": "tteokbokki",
+      "status": "blocked",
+      "statusReason": "공식 홈페이지 baedduck.co.kr 접속이 네트워크 오류(DNS/시간초과/연결 거부)로 실패. 이전 확인 HTTP 403과 함께 차단으로 기록",
+      "promotions": []
+    },
+    {
+      "brandId": "jaws",
+      "categoryId": "tteokbokki",
+      "status": "blocked",
+      "statusReason": "공식 홈페이지에서 연결되는 jawstopokki.co.kr 접속이 DNS/연결 오류로 실패해 배너·이벤트 확인 못함",
+      "promotions": []
+    },
+    {
+      "brandId": "schoolfood",
+      "categoryId": "tteokbokki",
+      "status": "blocked",
+      "statusReason": "공식 홈페이지 접속 시 자동등록방지 보안절차(사람 확인) 화면 표시. 뚫지 않음",
+      "promotions": []
+    },
+    {
+      "brandId": "eungtteok",
+      "categoryId": "tteokbokki",
+      "status": "no_discount",
+      "statusReason": "메인 배너 8장(메뉴 4종 PC·모바일) 그림과 팝업 5장(우수 가맹점·창업혜택·영양성분·매출)까지 확인. 금액 적힌 주문 할인 없음",
+      "promotions": []
+    },
+    {
+      "brandId": "youngdabang",
+      "categoryId": "tteokbokki",
+      "status": "no_discount",
+      "statusReason": "진행 중 이벤트는 만족도 조사(기프티콘 경품)뿐이고 상세까지 확인. 메인 팝업 그림 3장(신메뉴·조회수)에도 할인 금액 없음. 쿠팡이츠 3,000원은 종료된 과거 행사",
+      "promotions": []
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "yeopdduk",
+      "status": "no_discount",
+      "statusReason": "SKT T멤버십·KT 멤버십·LG U+ 멤버십 공식 제휴 페이지에서 엽기떡볶이 검색 결과 없음",
+      "promotions": []
+    }
+  ]
+}

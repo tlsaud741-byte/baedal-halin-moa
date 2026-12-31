@@ -3,7 +3,7 @@ import { join, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { partitionRankedBrands } from '../../src/domain/pricing';
 import type { Catalog, Promotion } from '../../src/types/catalog';
-import { isVipOnly, mergeMuseIntoCatalog, validateMuseFile } from '../lib/muse.mjs';
+import { isVipOnly, mergeMuseIntoCatalog, normalizeMuseBrands, validateMuseFile } from '../lib/muse.mjs';
 import { expireEndedPromotions } from '../lib/diff.mjs';
 
 const ROOT = resolve(process.cwd());
@@ -180,6 +180,30 @@ describe('뮤즈 할인 반영', () => {
     const top = winner(catalog, 'chicken', '2027-01-01', 'delivery', 'SKT')[0];
     expect(top.brand.id).toBe('bbq');
     expect(top.discountAmount).toBe(5000);
+  });
+
+  it('23곳 파일: 이름이 다른 도미노·엽떡을 맞춰 읽고, 도미노 VIP 할인은 순위에서 빼며, 엽떡 3,000원은 남긴다', () => {
+    const raw = read('automation/__tests__/muse-sample-23brands.json');
+    expect(validateMuseFile(raw, base(), NOW)).toHaveLength(2);
+    const muse = normalizeMuseBrands(raw);
+    expect(validateMuseFile(muse, base(), NOW)).toEqual([]);
+    const first = merge(base(), null, sample());
+    const next = merge(first.catalog, first.state, muse);
+    expect(next.report.added).toEqual(['도미노피자 · KT 멤버십 VVIP 초이스혜택', '도미노피자 · KT 멤버십 생일혜택']);
+    expect(brandOf(next.catalog, 'bhc').promotions).toHaveLength(1);
+    const rank = (cat: string, carrier: 'KT' | null) =>
+      partitionRankedBrands(next.catalog.categories.find((c) => c.id === cat)!.brands, {
+        orderMethod: 'pickup',
+        carrier,
+        dateStr: '2027-01-01',
+      }).discounted;
+    const dominos = rank('pizza', 'KT').find((g) => g.brand.id === 'dominos')!;
+    expect(dominos.bestPromotion!.discountValue).toBe(15);
+    // 기준 메뉴(29,400원)가 3만원 이상 조건에 못 미쳐 '조건을 바꾸면' 칸에 보입니다.
+    const vvip = dominos.otherActivePromotions.find((p) => p.promotion.discountValue === 20000)!;
+    expect(vvip.ineligibleReason).toContain('30,000원');
+    expect(vvip.promotion.hasCondition).toBe(true);
+    expect(rank('tteokbokki', null)[0]).toMatchObject({ discountAmount: 3000, brand: { id: 'yupdduk' } });
   });
 
   it('지금 앱이 쓰는 할인 정보도 브랜드 30곳, 겹치지 않는 id, 똑같은 파일 3개를 지킨다', () => {

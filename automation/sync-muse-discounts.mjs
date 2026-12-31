@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { mergeMuseIntoCatalog, toKstDate, validateMuseFile } from './lib/muse.mjs';
+import { mergeMuseIntoCatalog, normalizeMuseBrands, toKstDate, validateMuseFile } from './lib/muse.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..');
@@ -33,7 +33,7 @@ async function run() {
   const text = await downloadMuseFile();
   let muse;
   try {
-    muse = JSON.parse(text);
+    muse = normalizeMuseBrands(JSON.parse(text));
   } catch {
     throw new Error('뮤즈 파일이 깨져 있어요. 어제 정보를 그대로 둬요.');
   }

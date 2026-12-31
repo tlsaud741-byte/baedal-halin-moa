@@ -9,6 +9,8 @@ const DELIVERY_APPS = [
   ['요기요', /요기요/],
   ['땡겨요', /땡겨요/],
 ];
+// 뮤즈 파일과 앱이 다르게 부르는 브랜드 (뮤즈 이름: 앱 이름)
+const BRAND_ALIASES = { domino: 'dominos', yeopdduk: 'yupdduk' };
 const METHOD_UNKNOWN_RE = /배달\s*\/\s*포장 안 적혀 있음/;
 
 export function toKstDate(value) {
@@ -28,6 +30,17 @@ function isHttpsUrl(value) {
   } catch {
     return false;
   }
+}
+
+/** 뮤즈가 쓰는 브랜드 이름을 앱 이름으로 맞춥니다. */
+export function normalizeMuseBrands(data) {
+  if (!Array.isArray(data?.brands)) return data;
+  return {
+    ...data,
+    brands: data.brands.map((b) =>
+      Object.hasOwn(BRAND_ALIASES, b?.brandId) ? { ...b, brandId: BRAND_ALIASES[b.brandId] } : b,
+    ),
+  };
 }
 
 /** 문제가 하나라도 있으면 파일 전체를 반영하지 않습니다. 빈 배열이면 정상입니다. */
@@ -192,8 +205,11 @@ function isSameDealAsManual(muse, manual, todayKst) {
   if ((muse.carrier ?? null) !== (manual.carrier ?? null) || !overlaps(muse, manual)) return false;
   if (deliveryAppOf(muse) !== deliveryAppOf(manual)) return false;
   if (daysKey(muse) !== daysKey(manual)) return false;
-  if (muse.carrier) return isVipOnly(muse) === isVipOnly(manual);
-  return muse.discountType === manual.discountType && muse.discountValue === manual.discountValue;
+  if (muse.discountType !== manual.discountType) return false;
+  if (muse.discountValue === manual.discountValue) return true;
+  // 통신사 기본 할인은 값이 서로 달라도 같은 제휴로 보고 직접 넣은 쪽을 믿습니다. 생일 혜택처럼 조건이 따로 붙은 것은 별개입니다.
+  const isRegularCarrierDeal = muse.carrier && !manual.hasCondition && (!muse.hasCondition || isVipOnly(muse));
+  return Boolean(isRegularCarrierDeal) && isVipOnly(muse) === isVipOnly(manual);
 }
 
 function comparable(p, todayKst) {
