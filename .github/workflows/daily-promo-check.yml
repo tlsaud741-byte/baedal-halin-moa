@@ -1,0 +1,38 @@
+name: 매일 새벽 공식 할인 확인
+
+on:
+  schedule:
+    # 매일 한국시간 새벽 4시 (UTC 19:00)
+    - cron: '0 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-official-promos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 저장소 가져오기
+        uses: actions/checkout@v4
+
+      - name: Node 22 준비
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 공식 홈페이지 행사 확인 (토스 앱 밖에서 실행)
+        run: node automation/check-official-promos.mjs
+
+      - name: 확인 대기 목록과 자동 종료 결과 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add automation/pending-review.json automation/last-snapshot.json docs/catalog.json public/catalog.json src/data/bundledCatalog.json
+          if git diff --cached --quiet; then
+            echo "바뀐 내용이 없어 저장을 건너뛰어요."
+          else
+            git commit -m "chore: update pending promo review and expired deals"
+            git push
+          fi

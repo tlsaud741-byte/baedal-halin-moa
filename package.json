@@ -1,0 +1,38 @@
+{
+  "name": "baedal-halin-moa",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "node scripts/verify-release-build.mjs --pre && vite build && node scripts/verify-release-build.mjs --post && ait build",
+    "build:check": "node scripts/verify-release-build.mjs --pre && vite build && node scripts/verify-release-build.mjs --post",
+    "preview": "vite preview --port 4173",
+    "admin": "node scripts/admin-server.mjs",
+    "check:promos": "node automation/check-official-promos.mjs",
+    "check:promos:dry": "node automation/check-official-promos.mjs --dry-run",
+    "publish:catalog": "node scripts/publish-catalog.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "^3.13.0",
+    "@emotion/react": "^11.14.0",
+    "@toss/tds-mobile": "^2.5.1",
+    "@toss/tds-mobile-ait": "^2.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@apps-in-toss/devtools": "^3.13.0",
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.4"
+  }
+}

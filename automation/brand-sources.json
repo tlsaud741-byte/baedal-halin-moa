@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "auditedAt": "2027-01-01",
+  "userAgent": "BaedalHalinPromoChecker/1.0 (official-event-check; respects robots.txt)",
+  "blockedDeliveryAppHosts": [
+    "baemin.com",
+    "woowahan.com",
+    "coupangeats.com",
+    "coupang.com",
+    "yogiyo.co.kr",
+    "wesang.com"
+  ],
+  "brands": [
+    {
+      "categoryId": "chicken",
+      "brandId": "bbq",
+      "name": "BBQ",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": ["https://bbq.co.kr/events"],
+      "manualCheckUrl": "https://bbq.co.kr/",
+      "manualReason": "화면이 자바스크립트(JS)로 동적으로 그려져 정적 HTML로는 행사 본문이 비어 있음"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "bhc",
+      "name": "bhc",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": ["https://www.bhc.co.kr/event/ing.asp"],
+      "manualCheckUrl": "https://www.bhc.co.kr/",
+      "manualReason": "HTTP 403 접근 차단(우회 금지 원칙에 따라 자동 수집 중단)"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "kyochon",
+      "name": "교촌치킨",
+      "autoEnabled": true,
+      "robotsStatus": "allowed",
+      "termsStatus": "no_restriction_found",
+      "eventUrls": ["https://www.kyochon.com/event/ing.asp"],
+      "manualCheckUrl": "https://www.kyochon.com/event/ing.asp",
+      "manualReason": ""
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "goobne",
+      "name": "굽네치킨",
+      "autoEnabled": true,
+      "robotsStatus": "allowed",
+      "termsStatus": "no_restriction_found",
+      "eventUrls": ["https://www.goobne.co.kr/brd/event/list_p"],
+      "manualCheckUrl": "https://www.goobne.co.kr/brd/event/list_p",
+      "manualReason": ""
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "cheogajip",
+      "name": "처갓집양념치킨",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": ["https://www.cheogajip.co.kr/bbs/board.php?bo_table=event"],
+      "manualCheckUrl": "https://www.cheogajip.co.kr/",
+      "manualReason": "보안문자(사람 확인·자동등록방지) 차단으로 우회 없이 중단"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "nene",
+      "name": "네네치킨",
+      "autoEnabled": true,
+      "robotsStatus": "allowed",
+      "termsStatus": "no_restriction_found",
+      "eventUrls": ["https://nenechicken.com/home_event.asp"],
+      "manualCheckUrl": "https://nenechicken.com/home_event.asp",
+      "manualReason": ""
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "norang",
+      "name": "노랑통닭",
+      "autoEnabled": false,
+      "robotsStatus": "error",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.norangtongdak.co.kr/",
+      "manualReason": "구형 SSL 암호화(DH_KEY_TOO_SMALL) 오류로 기본 보안 접속 불가"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "puradak",
+      "name": "푸라닭",
+      "autoEnabled": true,
+      "robotsStatus": "allowed",
+      "termsStatus": "no_restriction_found",
+      "eventUrls": ["https://puradakchicken.com/news/event.asp"],
+      "manualCheckUrl": "https://puradakchicken.com/news/event.asp",
+      "manualReason": ""
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "mexicana",
+      "name": "멕시카나",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.mexicana.co.kr/",
+      "manualReason": "공식 정적 이벤트 게시판 주소를 확인하지 못함(메인 JS 렌더링)"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "pelicana",
+      "name": "페리카나",
+      "autoEnabled": false,
+      "robotsStatus": "missing_404",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.pelicana.co.kr/",
+      "manualReason": "공식 정적 이벤트 게시판 주소를 확인하지 못함(/event 404)"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "dominos",
+      "name": "도미노피자",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "forbidden",
+      "eventUrls": [],
+      "manualCheckUrl": "https://web.dominos.co.kr/event/list?gubun=E0300",
+      "manualReason": "이용약관/사이트 하단에 상업적 스크래핑 등 무단 사용 금지 명시"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "pizzahut",
+      "name": "피자헛",
+      "autoEnabled": false,
+      "robotsStatus": "error",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.pizzahut.co.kr/",
+      "manualReason": "해외·클라우드 서버(GitHub Actions 환경)에서 접속 불가(Network unreachable)"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "papajohns",
+      "name": "파파존스",
+      "autoEnabled": true,
+      "robotsStatus": "allowed",
+      "termsStatus": "no_restriction_found",
+      "eventUrls": [
+        "https://pji.co.kr/event/partner-discount/telecom",
+        "https://pji.co.kr/event/ongoing"
+      ],
+      "manualCheckUrl": "https://pji.co.kr/event/partner-discount/telecom",
+      "manualReason": ""
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "mrpizza",
+      "name": "미스터피자",
+      "autoEnabled": true,
+      "robotsStatus": "allowed",
+      "termsStatus": "no_restriction_found",
+      "eventUrls": [
+        "https://www.mrpizza.co.kr/bbs/board.php?bo_table=discount",
+        "https://www.mrpizza.co.kr/bbs/board.php?bo_table=event"
+      ],
+      "manualCheckUrl": "https://www.mrpizza.co.kr/bbs/board.php?bo_table=discount",
+      "manualReason": ""
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "alvolo",
+      "name": "피자알볼로",
+      "autoEnabled": false,
+      "robotsStatus": "error",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.pizzaalvolo.co.kr/",
+      "manualReason": "응답 시간 초과(해외·클라우드 서버 접속 불안정)"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "banolim",
+      "name": "반올림피자",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": ["https://order.banolimpizza.com/event/list"],
+      "manualCheckUrl": "https://order.banolimpizza.com/event/list",
+      "manualReason": "자바스크립트(SPA)로 그려져 정적 HTML로는 행사 목록을 읽을 수 없음"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "youngman",
+      "name": "청년피자",
+      "autoEnabled": false,
+      "robotsStatus": "missing_404",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://youngmanpizza.co.kr/",
+      "manualReason": "JS 동적 페이지이며 정적 이벤트 게시판 없음"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "59ricepizza",
+      "name": "오구쌀피자",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://xn--2e0b622b4gcxwb8x8a.kr/",
+      "manualReason": "공식 할인/이벤트 전용 게시판 구조 미확인"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "pizzamaru",
+      "name": "피자마루",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.pizzamaru.co.kr/community/faq",
+      "manualReason": "공식 이벤트 게시판 주소 미확인(/community/event 없음)"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "pizzaschool",
+      "name": "피자스쿨",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "http://pizzaschool.net/",
+      "manualReason": "상시 할인 이벤트 게시판 없음(매장별 포장/배달 가격 상이)"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "sinjeon",
+      "name": "신전떡볶이",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.sinjeon.co.kr/",
+      "manualReason": "정적 HTML에 할인/이벤트 공지 목록 없음"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "gamtan",
+      "name": "감탄떡볶이",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "http://www.gamtan.co.kr/",
+      "manualReason": "JS 동적 페이지이며 정적 이벤트 목록 없음"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "wehalmae",
+      "name": "우리할매떡볶이",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://wehalmae.co.kr/",
+      "manualReason": "할인/이벤트 전용 게시판 없음"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "baedduk",
+      "name": "배떡",
+      "autoEnabled": false,
+      "robotsStatus": "error",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.baedduk.com/",
+      "manualReason": "공식 도메인 DNS 미확인(접속 불가)"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "jaws",
+      "name": "죠스떡볶이",
+      "autoEnabled": false,
+      "robotsStatus": "missing_404",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.jawsfood.co.kr/",
+      "manualReason": "JS 리다이렉트/동적 화면으로 정적 이벤트 목록 없음"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "schoolfood",
+      "name": "스쿨푸드",
+      "autoEnabled": false,
+      "robotsStatus": "error",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.schoolfood.co.kr/",
+      "manualReason": "자체 서명 SSL 인증서 오류로 기본 보안 접속 불가"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "samcheop",
+      "name": "삼첩분식",
+      "autoEnabled": true,
+      "robotsStatus": "allowed",
+      "termsStatus": "no_restriction_found",
+      "eventUrls": ["https://samcheop.com/bbs/content.php?co_id=news&tab=1"],
+      "manualCheckUrl": "https://samcheop.com/bbs/content.php?co_id=news&tab=1",
+      "manualReason": ""
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "yupdduk",
+      "name": "동대문엽기떡볶이",
+      "autoEnabled": false,
+      "robotsStatus": "disallowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://pf.kakao.com/_xlxgBxjC",
+      "manualReason": "robots.txt에 'User-agent: * / Disallow: /' 차단 명시"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "eungtteok",
+      "name": "응급실국물떡볶이",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "http://eungtteok.kr/",
+      "manualReason": "할인/이벤트 전용 게시판 없음"
+    },
+    {
+      "categoryId": "tteokbokki",
+      "brandId": "youngdabang",
+      "name": "청년다방",
+      "autoEnabled": false,
+      "robotsStatus": "allowed",
+      "termsStatus": "unverified",
+      "eventUrls": [],
+      "manualCheckUrl": "https://www.youngdabang.com/",
+      "manualReason": "정적 HTML에 할인/이벤트 목록 없음"
+    }
+  ]
+}

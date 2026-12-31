@@ -1,0 +1,38 @@
+# 의존성 및 빌드 산출물
+node_modules/
+dist/
+.vite/
+.turbo/
+coverage/
+*.ait
+
+# 환경 변수 및 비밀 키·인증 파일
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.secret
+*secret*
+*credential*
+.npmrc
+
+# 압축 파일, 로그, 로컬 백업, 임시 파일
+*.zip
+*.log
+.local-backups/
+__pycache__/
+*.pyc
+*.tmp.png
+
+# 검증용 로컬 스크린샷 (검사용 zip에는 별도 포함)
+assets/verification/
+
+# OS·편집기 임시 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

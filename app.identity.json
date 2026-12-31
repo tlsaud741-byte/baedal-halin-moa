@@ -1,0 +1,24 @@
+{
+  "displayName": "배달할인모아",
+  "englishName": "BaedalMoa",
+  "appName": "baedal-halin-moa",
+  "subtitle": "오늘 치킨·피자·떡볶이 할인 큰 곳 비교",
+  "primaryColor": "#3182F6",
+  "remoteDataUrl": "",
+  "ads": {
+    "enabled": false,
+    "interstitialCooldownMinutes": 30,
+    "testIds": {
+      "bannerHome": "ait-ad-test-banner-id",
+      "bannerCompare": "ait-ad-test-banner-id",
+      "bannerDetail": "ait-ad-test-banner-id",
+      "interstitialDetailReturn": "ait-ad-test-interstitial-id"
+    },
+    "productionIds": {
+      "bannerHome": "",
+      "bannerCompare": "",
+      "bannerDetail": "",
+      "interstitialDetailReturn": ""
+    }
+  }
+}
