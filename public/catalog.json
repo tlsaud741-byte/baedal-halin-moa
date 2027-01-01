@@ -1055,6 +1055,46 @@
               "status": "published",
               "note": "VIP 등급 기준 20% 할인이며, 일반 등급은 15%예요. 포인트가 부족하면 사용할 수 없어요.",
               "membershipRequiredLabel": "통신사 멤버십 필요"
+            },
+            {
+              "id": "papajohns-1798786557964",
+              "title": "EVENT 크루아상 1만원 할인 2026.03.30 ~2027.01.08",
+              "channel": "자사앱",
+              "orderMethods": [
+                "delivery",
+                "pickup"
+              ],
+              "discountType": "fixed",
+              "discountValue": 10000,
+              "isUpTo": false,
+              "carrier": null,
+              "startDate": "2026-03-30",
+              "endDate": "2027-01-08",
+              "sourceName": "파파존스 공식 홈페이지",
+              "sourceUrl": "https://pji.co.kr/event/ongoing/9575",
+              "verifiedAt": "2027-01-01",
+              "status": "published",
+              "note": "감지 문구: 1만원 할인 (원문 페이지에서 정확한 금액·조건 확인 완료)"
+            },
+            {
+              "id": "papajohns-1798786640383",
+              "title": "EVENT 신규 회원 25% 할인쿠폰 2016.05.09 ~",
+              "channel": "자사앱",
+              "orderMethods": [
+                "delivery",
+                "pickup"
+              ],
+              "discountType": "percent",
+              "discountValue": 25,
+              "isUpTo": true,
+              "carrier": null,
+              "startDate": "2027-01-01",
+              "endDate": null,
+              "sourceName": "파파존스 공식 홈페이지",
+              "sourceUrl": "https://pji.co.kr/event/ongoing/2911",
+              "verifiedAt": "2027-01-01",
+              "status": "published",
+              "note": "감지 문구: 25% 할인 (원문 페이지에서 정확한 금액·조건 확인 완료)"
             }
           ],
           "priceSourceType": "official"

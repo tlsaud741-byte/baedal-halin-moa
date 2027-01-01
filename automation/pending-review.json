@@ -95,7 +95,7 @@
       "fingerprint": "33a0987174deb88d",
       "type": "new_candidate",
       "likelyDiscount": true,
-      "status": "pending",
+      "status": "rejected",
       "categoryId": "pizza",
       "brandId": "papajohns",
       "brandName": "파파존스",
@@ -105,7 +105,8 @@
       "endDate": null,
       "discountHint": "6만원 할인",
       "sourceUrl": "https://pji.co.kr/event/partner-discount/telecom",
-      "detectedAt": "2027-01-01"
+      "detectedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "cand-108b7556c77901b2",
@@ -146,7 +147,7 @@
       "fingerprint": "603558e1e5ab6c1f",
       "type": "new_candidate",
       "likelyDiscount": true,
-      "status": "pending",
+      "status": "approved",
       "categoryId": "pizza",
       "brandId": "papajohns",
       "brandName": "파파존스",
@@ -156,7 +157,8 @@
       "endDate": "2027-01-08",
       "discountHint": "1만원 할인",
       "sourceUrl": "https://pji.co.kr/event/ongoing/9575",
-      "detectedAt": "2027-01-01"
+      "detectedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "cand-ba1abbebfac05d7f",
@@ -214,7 +216,7 @@
       "fingerprint": "25057ca05572ad9e",
       "type": "new_candidate",
       "likelyDiscount": true,
-      "status": "pending",
+      "status": "approved",
       "categoryId": "pizza",
       "brandId": "papajohns",
       "brandName": "파파존스",
@@ -224,7 +226,8 @@
       "endDate": null,
       "discountHint": "25% 할인",
       "sourceUrl": "https://pji.co.kr/event/ongoing/2911",
-      "detectedAt": "2027-01-01"
+      "detectedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01"
     }
   ],
   "brandStatuses": [
