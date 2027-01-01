@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2027-01-01T07:38:55+09:00",
+  "lastCheckedAt": "2027-01-01T15:39:52+09:00",
   "promotions": {
     "mexicana-muse-dca49fe64c": {
       "brandId": "mexicana",
@@ -451,6 +451,248 @@
         "endDate": null,
         "sourceName": "도미노피자 공식 안내",
         "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "bbq-muse-da95ac35c1": {
+      "brandId": "bbq",
+      "promo": {
+        "id": "bbq-muse-da95ac35c1",
+        "title": "쿠팡이츠 슈퍼이츠 페스티벌 BBQ 5,000원 할인",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 5000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "BBQ 공식 안내",
+        "sourceUrl": "https://www.coupangeats.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "mexicana-muse-929faf3270": {
+      "brandId": "mexicana",
+      "promo": {
+        "id": "mexicana-muse-929faf3270",
+        "title": "배달의민족 배짱할인 멕시카나 5,000원 할인",
+        "channel": "배달의민족",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 5000,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "사용 선착순",
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "멕시카나 공식 안내",
+        "sourceUrl": "https://www.baemin.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "mexicana-muse-ed86d8e660": {
+      "brandId": "mexicana",
+      "promo": {
+        "id": "mexicana-muse-ed86d8e660",
+        "title": "배달의민족 배짱할인 멕시카나 4,000원 쿠폰",
+        "channel": "배달의민족",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 4000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "멕시카나 공식 안내",
+        "sourceUrl": "https://www.baemin.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "bhc-muse-41ddca892a": {
+      "brandId": "bhc",
+      "promo": {
+        "id": "bhc-muse-41ddca892a",
+        "title": "쿠팡이츠 슈퍼이츠 페스티벌 bhc 7,000원 할인",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 7000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "bhc 공식 안내",
+        "sourceUrl": "https://www.coupangeats.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "cheogajip-muse-62b128f4bf": {
+      "brandId": "cheogajip",
+      "promo": {
+        "id": "cheogajip-muse-62b128f4bf",
+        "title": "배달의민족 배짱할인 처갓집 7,000원 할인",
+        "channel": "배달의민족",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 7000,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "사용 선착순, 오전 10시부터 발급 가능",
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "처갓집양념치킨 공식 안내",
+        "sourceUrl": "https://www.baemin.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "cheogajip-muse-78ad9bf457": {
+      "brandId": "cheogajip",
+      "promo": {
+        "id": "cheogajip-muse-78ad9bf457",
+        "title": "배달의민족 배짱할인 처갓집 4,000원 할인",
+        "channel": "배달의민족",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 4000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "처갓집양념치킨 공식 안내",
+        "sourceUrl": "https://www.baemin.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "pizzahut-muse-7a6d77db7b": {
+      "brandId": "pizzahut",
+      "promo": {
+        "id": "pizzahut-muse-7a6d77db7b",
+        "title": "쿠팡이츠 슈퍼이츠 페스티벌 피자헛 6,000원 할인",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 6000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "피자헛 공식 안내",
+        "sourceUrl": "https://www.coupangeats.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "alvolo-muse-40039b0650": {
+      "brandId": "alvolo",
+      "promo": {
+        "id": "alvolo-muse-40039b0650",
+        "title": "배달의민족 배짱할인 피자알볼로 6,000원 쿠폰",
+        "channel": "배달의민족",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 6000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "피자알볼로 공식 안내",
+        "sourceUrl": "https://www.baemin.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "youngman-muse-f3f7268d00": {
+      "brandId": "youngman",
+      "promo": {
+        "id": "youngman-muse-f3f7268d00",
+        "title": "쿠팡이츠 슈퍼이츠 페스티벌 청년피자 4,000원 할인",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 4000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "청년피자 공식 안내",
+        "sourceUrl": "https://www.coupangeats.com",
+        "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "dominos-muse-719a26c704": {
+      "brandId": "dominos",
+      "promo": {
+        "id": "dominos-muse-719a26c704",
+        "title": "쿠팡이츠 슈퍼이츠 페스티벌 도미노 5,000원 할인",
+        "channel": "쿠팡이츠",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 5000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "startDate": null,
+        "endDate": "2027-01-01",
+        "sourceName": "도미노피자 공식 안내",
+        "sourceUrl": "https://www.coupangeats.com",
         "verifiedAt": "2027-01-01",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
