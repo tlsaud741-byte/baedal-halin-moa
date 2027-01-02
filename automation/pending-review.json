@@ -1,10 +1,118 @@
 {
   "schemaVersion": 1,
-  "lastRunAt": "2026-12-31T21:56:04.652Z",
-  "lastRunDateKst": "2027-01-01",
-  "lastExpiredCount": 0,
-  "expiredHistory": [],
+  "lastRunAt": "2027-01-02T00:29:54.817Z",
+  "lastRunDateKst": "2027-01-02",
+  "lastExpiredCount": 10,
+  "expiredHistory": [
+    {
+      "categoryId": "chicken",
+      "brandId": "bbq",
+      "brandName": "BBQ",
+      "promoId": "bbq-muse-da95ac35c1",
+      "title": "쿠팡이츠 슈퍼이츠 페스티벌 BBQ 5,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "bhc",
+      "brandName": "bhc",
+      "promoId": "bhc-muse-41ddca892a",
+      "title": "쿠팡이츠 슈퍼이츠 페스티벌 bhc 7,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "cheogajip",
+      "brandName": "처갓집양념치킨",
+      "promoId": "cheogajip-muse-62b128f4bf",
+      "title": "배달의민족 배짱할인 처갓집 7,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "cheogajip",
+      "brandName": "처갓집양념치킨",
+      "promoId": "cheogajip-muse-78ad9bf457",
+      "title": "배달의민족 배짱할인 처갓집 4,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "mexicana",
+      "brandName": "멕시카나",
+      "promoId": "mexicana-muse-929faf3270",
+      "title": "배달의민족 배짱할인 멕시카나 5,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "chicken",
+      "brandId": "mexicana",
+      "brandName": "멕시카나",
+      "promoId": "mexicana-muse-ed86d8e660",
+      "title": "배달의민족 배짱할인 멕시카나 4,000원 쿠폰",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "dominos",
+      "brandName": "도미노피자",
+      "promoId": "dominos-muse-719a26c704",
+      "title": "쿠팡이츠 슈퍼이츠 페스티벌 도미노 5,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "pizzahut",
+      "brandName": "피자헛",
+      "promoId": "pizzahut-muse-7a6d77db7b",
+      "title": "쿠팡이츠 슈퍼이츠 페스티벌 피자헛 6,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "alvolo",
+      "brandName": "피자알볼로",
+      "promoId": "alvolo-muse-40039b0650",
+      "title": "배달의민족 배짱할인 피자알볼로 6,000원 쿠폰",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    },
+    {
+      "categoryId": "pizza",
+      "brandId": "youngman",
+      "brandName": "청년피자",
+      "promoId": "youngman-muse-f3f7268d00",
+      "title": "쿠팡이츠 슈퍼이츠 페스티벌 청년피자 4,000원 할인",
+      "endDate": "2027-01-01",
+      "expiredAt": "2027-01-02"
+    }
+  ],
   "items": [
+    {
+      "id": "cand-9e7f1f96c9b58f77",
+      "fingerprint": "9e7f1f96c9b58f77",
+      "type": "new_candidate",
+      "likelyDiscount": true,
+      "status": "pending",
+      "categoryId": "chicken",
+      "brandId": "goobne",
+      "brandName": "굽네치킨",
+      "title": "굽네 인기 메뉴 최대 5천원 할인! 오늘 저녁 같이 굽네 시켜 먹을래? 1월 굽타임 2027.01.01 - 2027.01.31",
+      "detectedSummary": "2027-01-01 ~ 2027-01-31 / 5천원 할인",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
+      "discountHint": "5천원 할인",
+      "sourceUrl": "https://www.goobne.co.kr/brd/event/view_p?seq=91027",
+      "detectedAt": "2027-01-02"
+    },
     {
       "id": "cand-5f0a3bc88c426b6d",
       "fingerprint": "5f0a3bc88c426b6d",
@@ -239,7 +347,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://bbq.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "화면이 자바스크립트(JS)로 동적으로 그려져 정적 HTML로는 행사 본문이 비어 있음"
     },
@@ -251,7 +359,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.bhc.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "HTTP 403 접근 차단(우회 금지 원칙에 따라 자동 수집 중단)"
     },
@@ -263,7 +371,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "no_restriction_found",
       "manualCheckUrl": "https://www.kyochon.com/event/ing.asp",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "auto_checked",
       "extractedCount": 4,
       "newCandidateCount": 0,
@@ -277,11 +385,11 @@
       "robotsStatus": "allowed",
       "termsStatus": "no_restriction_found",
       "manualCheckUrl": "https://www.goobne.co.kr/brd/event/list_p",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "auto_checked",
-      "extractedCount": 2,
-      "newCandidateCount": 0,
-      "reason": "정상 확인 (행사 후보 2건 읽음)"
+      "extractedCount": 3,
+      "newCandidateCount": 1,
+      "reason": "정상 확인 (행사 후보 3건 읽음)"
     },
     {
       "categoryId": "chicken",
@@ -291,7 +399,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.cheogajip.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "보안문자(사람 확인·자동등록방지) 차단으로 우회 없이 중단"
     },
@@ -303,7 +411,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "no_restriction_found",
       "manualCheckUrl": "https://nenechicken.com/home_event.asp",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "auto_checked",
       "extractedCount": 0,
       "newCandidateCount": 0,
@@ -317,7 +425,7 @@
       "robotsStatus": "error",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.norangtongdak.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "구형 SSL 암호화(DH_KEY_TOO_SMALL) 오류로 기본 보안 접속 불가"
     },
@@ -329,7 +437,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "no_restriction_found",
       "manualCheckUrl": "https://puradakchicken.com/news/event.asp",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "auto_checked",
       "extractedCount": 3,
       "newCandidateCount": 0,
@@ -343,7 +451,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.mexicana.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "공식 정적 이벤트 게시판 주소를 확인하지 못함(메인 JS 렌더링)"
     },
@@ -355,7 +463,7 @@
       "robotsStatus": "missing_404",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.pelicana.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "공식 정적 이벤트 게시판 주소를 확인하지 못함(/event 404)"
     },
@@ -367,7 +475,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "forbidden",
       "manualCheckUrl": "https://web.dominos.co.kr/event/list?gubun=E0300",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "이용약관/사이트 하단에 상업적 스크래핑 등 무단 사용 금지 명시"
     },
@@ -379,7 +487,7 @@
       "robotsStatus": "error",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.pizzahut.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "해외·클라우드 서버(GitHub Actions 환경)에서 접속 불가(Network unreachable)"
     },
@@ -391,7 +499,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "no_restriction_found",
       "manualCheckUrl": "https://pji.co.kr/event/partner-discount/telecom",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "auto_checked",
       "extractedCount": 14,
       "newCandidateCount": 0,
@@ -405,7 +513,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "no_restriction_found",
       "manualCheckUrl": "https://www.mrpizza.co.kr/bbs/board.php?bo_table=discount",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "auto_checked",
       "extractedCount": 9,
       "newCandidateCount": 0,
@@ -419,7 +527,7 @@
       "robotsStatus": "error",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.pizzaalvolo.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "응답 시간 초과(해외·클라우드 서버 접속 불안정)"
     },
@@ -431,7 +539,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://order.banolimpizza.com/event/list",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "자바스크립트(SPA)로 그려져 정적 HTML로는 행사 목록을 읽을 수 없음"
     },
@@ -443,7 +551,7 @@
       "robotsStatus": "missing_404",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://youngmanpizza.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "JS 동적 페이지이며 정적 이벤트 게시판 없음"
     },
@@ -455,7 +563,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://xn--2e0b622b4gcxwb8x8a.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "공식 할인/이벤트 전용 게시판 구조 미확인"
     },
@@ -467,7 +575,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.pizzamaru.co.kr/community/faq",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "공식 이벤트 게시판 주소 미확인(/community/event 없음)"
     },
@@ -479,7 +587,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "http://pizzaschool.net/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "상시 할인 이벤트 게시판 없음(매장별 포장/배달 가격 상이)"
     },
@@ -491,7 +599,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.sinjeon.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "정적 HTML에 할인/이벤트 공지 목록 없음"
     },
@@ -503,7 +611,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "http://www.gamtan.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "JS 동적 페이지이며 정적 이벤트 목록 없음"
     },
@@ -515,7 +623,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://wehalmae.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "할인/이벤트 전용 게시판 없음"
     },
@@ -527,7 +635,7 @@
       "robotsStatus": "error",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.baedduk.com/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "공식 도메인 DNS 미확인(접속 불가)"
     },
@@ -539,7 +647,7 @@
       "robotsStatus": "missing_404",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.jawsfood.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "JS 리다이렉트/동적 화면으로 정적 이벤트 목록 없음"
     },
@@ -551,7 +659,7 @@
       "robotsStatus": "error",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.schoolfood.co.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "자체 서명 SSL 인증서 오류로 기본 보안 접속 불가"
     },
@@ -563,7 +671,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "no_restriction_found",
       "manualCheckUrl": "https://samcheop.com/bbs/content.php?co_id=news&tab=1",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "auto_checked",
       "extractedCount": 0,
       "newCandidateCount": 0,
@@ -577,7 +685,7 @@
       "robotsStatus": "disallowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://pf.kakao.com/_xlxgBxjC",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "robots.txt에 'User-agent: * / Disallow: /' 차단 명시"
     },
@@ -589,7 +697,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "http://eungtteok.kr/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "할인/이벤트 전용 게시판 없음"
     },
@@ -601,7 +709,7 @@
       "robotsStatus": "allowed",
       "termsStatus": "unverified",
       "manualCheckUrl": "https://www.youngdabang.com/",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "manual_required",
       "reason": "정적 HTML에 할인/이벤트 목록 없음"
     }

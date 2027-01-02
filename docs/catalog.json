@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "basisNotice": "배달비 빼고, 브랜드마다 대표 메뉴 정가에 등급 상관없이 받는 확정 공식 할인 금액을 큰 순서로 비교해요. ('최대'·VIP 전용·조건 붙은 할인은 순위에서 빼고 브랜드 안에서 따로 보여 드려요.)",
   "storeNotice": "매장마다 메뉴 가격과 행사 참여 여부, 배달비가 다를 수 있어요. 주문 전에 꼭 확인해 주세요.",
   "categories": [
@@ -39,7 +39,7 @@
               "sourceName": "BBQ 공식 안내",
               "sourceUrl": "https://www.coupangeats.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
@@ -97,7 +97,7 @@
               "sourceName": "bhc 공식 안내",
               "sourceUrl": "https://www.coupangeats.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
@@ -206,7 +206,7 @@
               "sourceName": "처갓집양념치킨 공식 안내",
               "sourceUrl": "https://www.baemin.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             },
             {
@@ -227,7 +227,7 @@
               "sourceName": "처갓집양념치킨 공식 안내",
               "sourceUrl": "https://www.baemin.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
@@ -391,7 +391,7 @@
               "sourceName": "멕시카나 공식 안내",
               "sourceUrl": "https://www.baemin.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             },
             {
@@ -412,7 +412,7 @@
               "sourceName": "멕시카나 공식 안내",
               "sourceUrl": "https://www.baemin.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
@@ -687,7 +687,7 @@
               "sourceName": "도미노피자 공식 안내",
               "sourceUrl": "https://www.coupangeats.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
@@ -908,7 +908,7 @@
               "sourceName": "피자헛 공식 안내",
               "sourceUrl": "https://www.coupangeats.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
@@ -1359,7 +1359,7 @@
               "sourceName": "피자알볼로 공식 안내",
               "sourceUrl": "https://www.baemin.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
@@ -1649,7 +1649,7 @@
               "sourceName": "청년피자 공식 안내",
               "sourceUrl": "https://www.coupangeats.com",
               "verifiedAt": "2027-01-01",
-              "status": "published",
+              "status": "ended",
               "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
             }
           ],
