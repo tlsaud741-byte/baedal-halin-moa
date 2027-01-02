@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2027-01-01T15:39:52+09:00",
+  "lastCheckedAt": "2027-01-02T06:22:11+09:00",
   "promotions": {
     "mexicana-muse-dca49fe64c": {
       "brandId": "mexicana",
@@ -22,7 +22,7 @@
         "endDate": null,
         "sourceName": "멕시카나 공식 안내",
         "sourceUrl": "https://mexicana.spge.kr/event/detail/305",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -45,7 +45,7 @@
         "endDate": "2027-01-03",
         "sourceName": "페리카나 공식 안내",
         "sourceUrl": "https://www.pelicana.co.kr/community/event_detail?id=225",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -68,7 +68,7 @@
         "endDate": "2027-01-03",
         "sourceName": "페리카나 공식 안내",
         "sourceUrl": "https://www.pelicana.co.kr/community/event_detail?id=225",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -98,7 +98,7 @@
         "endDate": "2027-12-31",
         "sourceName": "피자헛 공식 안내",
         "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/hellopizzahut",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -128,7 +128,7 @@
         "endDate": "2027-12-31",
         "sourceName": "피자헛 공식 안내",
         "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/hellopizzahut",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -152,7 +152,7 @@
         "endDate": null,
         "sourceName": "피자헛 공식 안내",
         "sourceUrl": "https://auth.pizzahut.co.kr/misc/partner-discount",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
@@ -199,12 +199,12 @@
         "daysOfWeek": [
           3
         ],
-        "memberCondition": "매주 수요일, 배달 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상",
+        "memberCondition": "매주 수요일, 배달 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상, 마케팅 정보 동의 필수",
         "startDate": "2024-07-01",
         "endDate": "2027-08-03",
         "sourceName": "반올림피자 공식 안내",
         "sourceUrl": "https://www.banolimpizza.com/event/detail/72199715-0c23-4adf-b47f-81564065775d",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -225,12 +225,12 @@
         "daysOfWeek": [
           3
         ],
-        "memberCondition": "매주 수요일, 포장 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상",
+        "memberCondition": "매주 수요일, 포장 전용, 앱 주문, 전메뉴, 피자 라지 사이즈 이상, 마케팅 정보 동의 필수",
         "startDate": "2024-07-01",
         "endDate": "2027-08-03",
         "sourceName": "반올림피자 공식 안내",
         "sourceUrl": "https://www.banolimpizza.com/event/detail/72199715-0c23-4adf-b47f-81564065775d",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -248,12 +248,12 @@
         "isUpTo": false,
         "hasCondition": false,
         "carrier": null,
-        "memberCondition": "반올림 APP 전용, 상시 진행, 피자 레귤러 사이즈 이상",
+        "memberCondition": "반올림 APP 전용, 상시 진행, 피자 레귤러 사이즈 이상, 마케팅 정보 동의 필수",
         "startDate": "2024-07-01",
         "endDate": "2027-08-03",
         "sourceName": "반올림피자 공식 안내",
         "sourceUrl": "https://www.banolimpizza.com/event/detail/9f0a8fdf-a27c-4364-b585-f953935ff440",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -276,8 +276,8 @@
         "startDate": null,
         "endDate": null,
         "sourceName": "반올림피자 공식 안내",
-        "sourceUrl": "https://www.banolimpizza.com/",
-        "verifiedAt": "2027-01-01",
+        "sourceUrl": "https://order.banolimpizza.com/",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
@@ -302,7 +302,7 @@
         "endDate": "2027-01-17",
         "sourceName": "청년피자 공식 안내",
         "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=190",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
@@ -327,7 +327,7 @@
         "endDate": "2027-01-10",
         "sourceName": "청년피자 공식 안내",
         "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=191",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
@@ -352,7 +352,7 @@
         "endDate": "2027-01-10",
         "sourceName": "청년피자 공식 안내",
         "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=192",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
@@ -377,7 +377,7 @@
         "endDate": "2027-01-17",
         "sourceName": "청년피자 공식 안내",
         "sourceUrl": "https://www.youngmanpizza.co.kr/sub04/event_view.php?seq=193",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
@@ -427,7 +427,7 @@
         "endDate": null,
         "sourceName": "도미노피자 공식 안내",
         "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published"
       }
     },
@@ -451,7 +451,7 @@
         "endDate": null,
         "sourceName": "도미노피자 공식 안내",
         "sourceUrl": "https://membership.kt.com/discount/partner/C21/68/PartnerDetail.do",
-        "verifiedAt": "2027-01-01",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
@@ -694,6 +694,104 @@
         "sourceName": "도미노피자 공식 안내",
         "sourceUrl": "https://www.coupangeats.com",
         "verifiedAt": "2027-01-01",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "cheogajip-muse-594c414838": {
+      "brandId": "cheogajip",
+      "promo": {
+        "id": "cheogajip-muse-594c414838",
+        "title": "멤버십 앱 포장 2,000P 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 2000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "처갓집 멤버십 앱 포장 주문, 포인트 할인",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "처갓집양념치킨 공식 안내",
+        "sourceUrl": "https://www.cheogajip.co.kr/main.php",
+        "verifiedAt": "2027-01-02",
+        "status": "published"
+      }
+    },
+    "cheogajip-muse-d52dfe00e4": {
+      "brandId": "cheogajip",
+      "promo": {
+        "id": "cheogajip-muse-d52dfe00e4",
+        "title": "멤버십 1,000P 쿠폰",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "fixed",
+        "discountValue": 1000,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "처갓집 멤버십",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "처갓집양념치킨 공식 안내",
+        "sourceUrl": "https://www.cheogajip.co.kr/main.php",
+        "verifiedAt": "2027-01-02",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "pizzahut-muse-bab773d172": {
+      "brandId": "pizzahut",
+      "promo": {
+        "id": "pizzahut-muse-bab773d172",
+        "title": "회원 사이드메뉴 50% 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "percent",
+        "discountValue": 50,
+        "isUpTo": false,
+        "hasCondition": true,
+        "carrier": null,
+        "memberCondition": "피자헛 회원, 사이드메뉴만",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "피자헛 공식 안내",
+        "sourceUrl": "https://www.pizzahut.co.kr/cs/event/extra/memberBenefit",
+        "verifiedAt": "2027-01-02",
+        "status": "published",
+        "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
+      }
+    },
+    "banolim-muse-7887159573": {
+      "brandId": "banolim",
+      "promo": {
+        "id": "banolim-muse-7887159573",
+        "title": "삼성카드 15% 할인",
+        "channel": "공식 홈페이지/앱",
+        "orderMethods": [
+          "delivery",
+          "pickup"
+        ],
+        "discountType": "percent",
+        "discountValue": 15,
+        "isUpTo": false,
+        "hasCondition": false,
+        "carrier": null,
+        "memberCondition": "삼성카드 결제",
+        "startDate": null,
+        "endDate": null,
+        "sourceName": "반올림피자 공식 안내",
+        "sourceUrl": "https://order.banolimpizza.com/",
+        "verifiedAt": "2027-01-02",
         "status": "published",
         "note": "배달·포장 중 어디에 되는지는 안내에 적혀 있지 않아요. 주문 전에 확인해 주세요."
       }
